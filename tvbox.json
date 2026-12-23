@@ -1,0 +1,13 @@
+{
+  "sites": [
+    {
+      "key": "baofen",
+      "name": "暴风资源",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/busysha/yinxia/main/baofen.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
